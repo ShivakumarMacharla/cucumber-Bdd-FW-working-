@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+
+    <Properties>
+        <!-- Log file location -->
+        <Property name="LOG_PATH">logs</Property>
+        <Property name="LOG_FILE">automation.log</Property>
+    </Properties>
+
+    <Appenders>
+
+        <!-- Console Appender -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout
+                pattern="%d{dd-MM-yyyy HH:mm:ss} [%t] %-5level %c{1} - %msg%n"/>
+        </Console>
+
+        <!-- Rolling File Appender -->
+        <RollingFile name="File"
+                     fileName="${LOG_PATH}/${LOG_FILE}"
+                     filePattern="${LOG_PATH}/automation-%d{yyyy-MM-dd}-%i.log.gz">
+
+            <PatternLayout
+                pattern="%d{dd-MM-yyyy HH:mm:ss} [%t] %-5level %c{1} - %msg%n"/>
+
+            <Policies>
+                <!-- Create new file after 10 MB -->
+                <SizeBasedTriggeringPolicy size="10 MB"/>
+
+                <!-- Also create a new file every day -->
+                <TimeBasedTriggeringPolicy interval="1"/>
+            </Policies>
+
+            <!-- Keep last 5 log files -->
+            <DefaultRolloverStrategy max="5"/>
+
+        </RollingFile>
+
+    </Appenders>
+
+    <Loggers>
+
+        <!-- Root Logger -->
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="File"/>
+        </Root>
+
+    </Loggers>
+
+</Configuration>

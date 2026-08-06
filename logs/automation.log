@@ -1,0 +1,42 @@
+06-08-2026 15:01:57 [main] INFO  BaseClass - launched Browser
+06-08-2026 15:01:58 [main] INFO  BaseClass - user_is_on_login_page
+06-08-2026 15:01:59 [main] INFO  BaseClass - click_on_login_button
+06-08-2026 15:01:59 [main] INFO  BaseClass - user_is_navigated_to_home_page
+06-08-2026 15:01:59 [main] INFO  BaseClass - close_the_browser
+06-08-2026 15:10:15 [main] INFO  BaseClass - launched Browser
+06-08-2026 15:10:17 [main] INFO  Loginstep - user_is_on_login_page
+06-08-2026 15:10:18 [main] INFO  Loginstep - click_on_login_button
+06-08-2026 15:10:18 [main] INFO  Loginstep - user_is_navigated_to_home_page
+06-08-2026 15:10:19 [main] INFO  Loginstep - close_the_browser
+06-08-2026 15:10:54 [main] INFO  BaseClass - launched Browser
+06-08-2026 15:10:55 [main] INFO  Loginstep - user_is_on_login_page
+06-08-2026 15:10:56 [main] INFO  Loginstep - click_on_login_button
+06-08-2026 15:10:56 [main] INFO  Loginstep - user_is_navigated_to_home_page
+06-08-2026 15:10:56 [main] INFO  Homestep - user_able_to_add_the_items_to_cart
+06-08-2026 15:10:56 [main] INFO  Homestep - validate_the_items_are_added_or_not
+06-08-2026 15:10:56 [main] INFO  Loginstep - close_the_browser
+06-08-2026 19:35:05 [main] INFO  BaseClass - launched Browser
+06-08-2026 19:35:05 [main] INFO  Loginstep - user_is_on_login_page
+06-08-2026 19:35:06 [main] INFO  Loginstep - click_on_login_button
+06-08-2026 19:35:06 [main] INFO  Loginstep - user_is_navigated_to_home_page
+06-08-2026 19:35:06 [main] INFO  Homestep - user_able_to_add_the_items_to_cart
+06-08-2026 19:35:06 [main] INFO  Homestep - validate_the_items_are_added_or_not
+06-08-2026 19:35:06 [main] INFO  Loginstep - close_the_browser
+06-08-2026 19:35:40 [main] INFO  BaseClass - launched Browser
+06-08-2026 19:35:40 [main] INFO  Loginstep - user_is_on_login_page
+06-08-2026 19:35:41 [main] INFO  Loginstep - click_on_login_button
+06-08-2026 19:35:41 [main] INFO  Loginstep - user_is_navigated_to_home_page
+06-08-2026 19:35:41 [main] INFO  Homestep - user_able_to_add_the_items_to_cart
+06-08-2026 19:35:41 [main] INFO  Homestep - validate_the_items_are_added_or_not
+06-08-2026 19:35:41 [main] INFO  Loginstep - close_the_browser
+06-08-2026 19:37:20 [main] INFO  BaseClass - launched Browser
+06-08-2026 19:37:21 [main] INFO  Loginstep - user_is_on_login_page
+06-08-2026 19:37:21 [main] INFO  Loginstep - click_on_login_button
+06-08-2026 19:37:21 [main] INFO  Loginstep - user_is_navigated_to_home_page
+06-08-2026 19:37:21 [main] INFO  Homestep - user_able_to_add_the_items_to_cart
+06-08-2026 19:37:21 [main] INFO  Homestep - validate_the_items_are_added_or_not
+06-08-2026 19:37:22 [main] INFO  Loginstep - close_the_browser
+06-08-2026 19:52:46 [main] INFO  BaseClass - launched Browser
+06-08-2026 19:52:47 [main] INFO  Loginstep - user_is_on_login_page
+06-08-2026 19:52:47 [main] INFO  Loginstep - click_on_login_button
+06-08-2026 19:52:47 [main] INFO  Loginstep - user_is_navigated_to_home_page
